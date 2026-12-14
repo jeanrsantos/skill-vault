@@ -167,7 +167,7 @@ def find_browser() -> str:
         found = shutil.which(cmd)
         if found:
             return found
-    raise FileNotFoundError("No Chrome or Edge executable found for headless PDF rendering.")
+    raise FileNotFoundError("No Chrome, Chromium, or Edge executable found for headless PDF rendering.")
 
 
 def inline_md(text: str) -> str:
